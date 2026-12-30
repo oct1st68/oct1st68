@@ -1,10 +1,7 @@
-<h1 align="center">Hi 👋, I'm Nguyen Trung </h1>
+<h1 align="center">Hi 👋, I'm Nguyen Trung</h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=oct1st68&label=Profile%20views&color=0e75b6&style=flat" alt="oct1st68" /> </p>
+I'm a Computer Science student at International University (VNU-HCM), aiming to become a software engineer. I like starting from a real problem, figuring out what people actually need, and building the thing that fixes it.
 
-- 🔭 I’m interested in **Sleeping**
-
-- 👨‍💻 All of my projects are available at **my github**
-
-- ⚡ Fun fact **if you know, i don't know**
+<p align="center">
+  <b>Still here? Go find out more about me on <a href="https://oct1st-portfolio.vercel.app/">My Portfolio</a>.</b><br><br>
 </p>
